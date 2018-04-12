@@ -4,6 +4,21 @@ This page will list information to use the general commands.
 
 All examples are case-insensitive. `?ping` will work the same as `?PING`.
 
+## Help
+
+Replies back with a listing of all of the commands, and what parameters they take. Tries to direct message the user that sent the command.
+
+The help text isn't very good, this wiki may prove to be
+more useful.
+
+Example: `?help`
+
+## Help Here
+
+Effectively the same as Help, but will post the help text in the same channel that the command was received in.
+
+Example: `?helphere`
+
 ## Ping
 
 A basic ping/pong command that replies back with the text "Pong!".
