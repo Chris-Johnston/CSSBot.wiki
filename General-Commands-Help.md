@@ -29,11 +29,20 @@ Example: `?ping`
 
 A simple echo command that replies back with the text that you provide.
 
+Parameters:
+ - Text: Whatever you want the bot to echo back to you.
+ There is no need to enclose this text in double quotes.
+
 Example: `?echo test`
 
 ## About / GitHub
 
-Replies back with a link to this GitHub repository, where users can find more information about the bot.
+Replies back with a link to this GitHub repository,
+where users can find more information about the bot.
+
+Aliases:
+ - `About`
+ - `GitHub`
 
 Example: `?about`, `?github`
 
@@ -46,6 +55,10 @@ if they were sent by CSSBot, then they get deleted.
 Also will attempt to delete the message that issued the
 command.
 
+Parameters:
+ - Amount: An integer number [0-25] of the number
+ of messages to go through.
+
 Example: `?cleanup 25`
 
 ## Invite Link
@@ -53,6 +66,9 @@ Example: `?cleanup 25`
 **Requires the user permission to embed links.**
 
 Replies back with text explaining how to invite the bot to the server, and the invite link for it.
+
+Aliases:
+ - `InviteLink`
 
 Example: `?InviteLink`
 
